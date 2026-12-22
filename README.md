@@ -87,7 +87,7 @@
 | Project | Description | Tech |
 |--------|-------------|------|
 | [MNIST Digit Recognition]([https://github.com/devarshpatel18/mnist-digit-recognition-tensorflow]) | 99.41% accuracy CNN model | TensorFlow, Keras |
-| [Generative AI Projects]([https://github.com/devarshpatel18/GenAI-Projects]) 
+| [Generative AI Projects]([https://github.com/devarshpatel18/GenAI-Projects]) | Multi-format RAG assistant (PDF/DOCX/CSV/XLSX/Vision) with hybrid search, streaming & citations, plus AI Agents and Chain-of-Thought apps | Python, Gemini, Chainlit, LangChain, Qdrant
 
 ---
 

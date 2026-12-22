@@ -2,7 +2,7 @@
 <h3 align="center">MSc IT Student | AI & ML Enthusiast | Data Science</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7971E&center=true&width=435&lines=Machine+Learning+Engineer;Deep+Learning+Enthusiast;Data+Science+%7C+AI+%7C+NLP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7971E&center=true&width=435&lines=Machine+Learning+Engineer;Generative+Enthusiast;Deep+Learning+Enthusiast;Data+Science+%7C+AI+%7C+NLP" alt="Typing SVG" />
 </p>
 
 ---

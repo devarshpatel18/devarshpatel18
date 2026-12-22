@@ -87,7 +87,7 @@
 | Project | Description | Tech |
 |--------|-------------|------|
 | [MNIST Digit Recognition]([https://github.com/devarshpatel18/mnist-digit-recognition-tensorflow]) | 99.41% accuracy CNN model | TensorFlow, Keras |
-| More coming soon... | | |
+| [Generative AI Projects] ([https://github.com/devarshpatel18/GenAI-Projects]) 
 
 ---
 

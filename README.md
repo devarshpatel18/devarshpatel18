@@ -86,8 +86,10 @@
 ---
 
 ### 🏆 Certifications
+- 🥇 Ignite Prompt Premiere League(2025)
 - 📜 Tata GenAI Powered Data Analytics — Forage (Jan 2026)
-
+- 🥈 HR Symposium Battle((2026)
+- 📜Claude 101 Certificate — Anthropic (Prompt engineering, AI workflows, and safe LLM usage)(2026)
 ---
 
 ### 🔗 Connect With Me

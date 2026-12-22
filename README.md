@@ -8,9 +8,9 @@
 
 ### 🧠 About Me
 - 🎓 MSc IT at **GLS University, Ahmedabad** (2025–2027)
-- 🔭 Currently working on **Deep Learning & NLP Projects**
+- 🔭 Currently working on **Generative AI & and AI/ML Projects**
 - 🌱 Learning **Transformers, LLMs, and Generative AI**
-- 💡 Interested in **ML, Data Science, Computer Vision, NLP**
+- 💡 Interested in **ML, Data Science,GenAI**
 - 📫 Reach me at: **devarshrupareliya@gmail.com**
 
 ---

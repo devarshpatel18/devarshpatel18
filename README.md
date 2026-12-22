@@ -83,8 +83,8 @@
 | [MNIST Digit Recognition]([https://github.com/devarshpatel18/mnist-digit-recognition-tensorflow]) | 99.41% accuracy CNN model | TensorFlow, Keras |
 | [Generative AI Projects]([https://github.com/devarshpatel18/GenAI-Projects]) | Multi-format RAG assistant (PDF/DOCX/CSV/XLSX/Vision) with hybrid search, streaming & citations, plus AI Agents and Chain-of-       Thought apps | Python, Gemini, Chainlit, LangChain, Qdrant |
 | [Easy Interview]([https://github.com/devarshpatel18/easy-interview]) | AI-powered interview prep tool for practicing Q&A, Multiple Languages, and mock technical interviews | Python, Gemini-Flash-2.0, Html,      CSS, SQLite |
-|
-
+| [GlobeTrotter]([https://github.com/herculesbravo06/ODOO-X-LDCE-PRE]) | Full-Stack travel planning platform built for the Odoo x LCDE Pre-Hackathon. | JavaScript, React.js, HTML5, PHP, Java Web Toolkit, MySQL |
+| Many More to Come...
 
 ---
 
